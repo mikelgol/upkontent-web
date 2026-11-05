@@ -1,0 +1,253 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cuéntanos tu proyecto | UpKontent y Marketing con Laura</title><link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:'Archivo';font-weight:400 800;font-display:swap;src:url(/assets/archivo.woff2) format('woff2')}</style><link rel="icon" href="/assets/favicon-96.png" type="image/png"><link rel="canonical" href="https://upkontent.com/cuentanos-tu-proyecto"><meta name="robots" content="noindex"><meta name="description" content="Cuéntanos en 10 segundos tu negocio y lo que buscas, y seguimos la conversación por WhatsApp."></head><body>
+<style>
+  :root{
+    color-scheme:light;
+    --ink:#0C0C0F;
+    --ink-dim:#5B6472;
+    --paper:#FFFFFF;
+    --paper-raised:#F2F6FB;
+    --paper-raised-2:#E6EEF8;
+    --accent:#0B6FC4;
+    --accent-hover:#0A5FA8;
+    --mustard:#E8B23D;
+    --line: rgba(24,20,16,0.12);
+    --line-strong: rgba(24,20,16,0.24);
+    --shadow: 0 10px 28px -8px rgba(24,20,16,0.16), 0 2px 6px rgba(24,20,16,0.06);
+    --radius: 16px;
+    --radius-sm: 10px;
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; }
+
+  body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Archivo', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    padding:32px 20px 28px;
+  }
+
+  .card{
+    width:100%;
+    max-width:420px;
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+  }
+
+  .eyebrow{
+    display:inline-block;
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--ink-dim);
+  }
+
+  h1{
+    margin:10px 0 0;
+    font-size:clamp(28px,7vw,34px);
+    line-height:1.15;
+    letter-spacing:-0.01em;
+    text-wrap:balance;
+  }
+
+  .lede{
+    margin:14px 0 0;
+    max-width:38ch;
+    font-size:15px;
+    line-height:1.5;
+    color:var(--ink-dim);
+  }
+
+  form{
+    margin-top:28px;
+    display:grid;
+    gap:16px;
+    padding:22px;
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+  }
+
+  .field{ display:grid; gap:6px; }
+
+  .field label{
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--ink);
+  }
+
+  .field input{
+    padding:11px 13px;
+    border:1px solid var(--line-strong);
+    border-radius:var(--radius-sm);
+    background:var(--paper);
+    color:var(--ink);
+    font:inherit;
+    font-size:14.5px;
+  }
+
+  .field input::placeholder{ color:var(--ink-dim); opacity:0.7; }
+
+  .field input:focus{
+    outline:2px solid var(--accent);
+    outline-offset:1px;
+  }
+
+  .toggle-row{
+    display:flex;
+    gap:10px;
+  }
+
+  .toggle-btn{
+    flex:1;
+    padding:11px 13px;
+    border:1px solid var(--line-strong);
+    border-radius:var(--radius-sm);
+    background:var(--paper);
+    color:var(--ink);
+    font:inherit;
+    font-size:14.5px;
+    cursor:pointer;
+    transition:background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .toggle-btn:hover{ border-color:var(--accent); }
+
+  .toggle-btn.active{
+    background:var(--accent);
+    border-color:var(--accent);
+    color:#fff;
+  }
+
+  button{
+    margin-top:2px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:12px 18px;
+    background:var(--accent);
+    color:#fff;
+    font:inherit;
+    font-weight:500;
+    font-size:14.5px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:background 0.15s ease, transform 0.15s ease;
+  }
+
+  button:hover{ background:var(--accent-hover); }
+  button:active{ transform:scale(0.98); }
+
+  .fineprint{
+    margin:12px 0 0;
+    font-size:12px;
+    color:var(--ink-dim);
+    text-align:center;
+  }
+
+  .form-error{
+    margin:-4px 0 0;
+    font-size:13px;
+    font-weight:600;
+    color:var(--accent);
+    text-align:center;
+  }
+
+  .back{
+    margin-top:26px;
+    font-size:13px;
+    color:var(--ink-dim);
+    text-decoration:none;
+  }
+  .back:hover{ color:var(--ink); }
+
+  footer{
+    margin-top:34px;
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+    color:var(--ink-dim);
+    border-top:1px solid var(--line);
+    padding-top:14px;
+  }
+
+  @media (max-width:420px){
+    form{ padding:18px; }
+  }
+</style>
+
+<div class="card">
+  <span class="eyebrow">Antes de hablar por WhatsApp</span>
+  <h1>Cuéntanos dos cosas y seguimos por WhatsApp</h1>
+  <p class="lede">Así, cuando te escribamos, vamos directas a lo tuyo, sin vueltas ni mensajes genéricos.</p>
+
+  <form id="waForm" novalidate>
+    <div class="field">
+      <label for="waNegocio">¿A qué se dedica tu negocio?</label>
+      <input type="text" id="waNegocio" name="negocio" required placeholder="Ej. peluquería, asesoría, tienda de ropa">
+    </div>
+    <div class="field">
+      <label for="waObjetivo">¿Qué te gustaría conseguir?</label>
+      <input type="text" id="waObjetivo" name="objetivo" required placeholder="Ej. más clientes, más visibilidad, no sé qué publicar">
+    </div>
+    <div class="field">
+      <label>¿Tienes más de 800€ al mes para invertir en redes sociales?</label>
+      <div class="toggle-row" id="waPresupuesto" role="radiogroup" aria-label="Presupuesto">
+        <button type="button" class="toggle-btn" data-value="Sí">Sí</button>
+        <button type="button" class="toggle-btn" data-value="No">No</button>
+      </div>
+    </div>
+    <p class="form-error" id="waError" hidden>Falta algún dato: revisa los tres campos.</p>
+    <button type="submit">Hablar por WhatsApp →</button>
+    <p class="fineprint">Se abre WhatsApp con el mensaje ya escrito, listo para enviar.</p>
+  </form>
+
+  <a class="back" href="/">← Volver</a>
+
+  <footer>
+    <span>@marketingconlauraa</span>
+    <span>Vitoria-Gasteiz</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var form = document.getElementById('waForm');
+  var presupuestoValue = '';
+  var toggleBtns = document.querySelectorAll('.toggle-btn');
+  toggleBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toggleBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      presupuestoValue = btn.getAttribute('data-value');
+    });
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var errorEl = document.getElementById('waError');
+    var negocio = document.getElementById('waNegocio').value.trim();
+    var objetivo = document.getElementById('waObjetivo').value.trim();
+    if(!negocio || !objetivo || !presupuestoValue){
+      errorEl.hidden = false;
+      return;
+    }
+    errorEl.hidden = true;
+    var mensaje = 'Hola! Tengo un negocio de ' + negocio + ' y me gustaría conseguir ' + objetivo + '. ¿Tengo más de 800€ al mes para invertir en redes sociales? ' + presupuestoValue + '. Me gustaría saber más sobre vuestros servicios.';
+    var numero = '34661199125';
+    var url = 'https://wa.me/' + numero + '?text=' + encodeURIComponent(mensaje);
+    window.location.href = url;
+  });
+})();
+</script>
+
+</body></html>
