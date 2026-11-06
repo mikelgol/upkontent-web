@@ -14,12 +14,14 @@
 <meta property="og:url" content="https://upkontent.com/casos/">
 <meta property="og:image" content="https://upkontent.com/assets/206b2fc896258e8f.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1E9BF0">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/base.css?v=f743d6c3">
-<link rel="stylesheet" href="/assets/site.css?v=5f169b30">
+<link rel="preload" href="/assets/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/ui.css?v=bf69c45a">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/assets/ui.js?v=4e43e7a6" defer></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -161,30 +163,20 @@
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
-<header class="site-head">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="UpKontent, inicio"><img src="/assets/logo-64.png" alt="" width="34" height="34">UpKontent</a>
-    <a class="cta head-cta" href="/#contacto">Hablemos</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="/" aria-label="UpKontent, inicio"><img src="/assets/logo-64.png" alt="" width="30" height="30">UpKontent</a>
+    <nav class="menu" id="menu" aria-label="Principal"><ul><li class="has-sub"><a href="/#servicios">Servicios</a><ul class="submenu"><li><a href="/agencia-redes-sociales-vitoria/">Agencia de redes sociales en Vitoria</a></li><li><a href="/grabacion-videos-empresas-vitoria/">Grabación de vídeos para empresas</a></li><li><a href="/agencia-publicidad-vitoria/">Publicidad en Meta Ads</a></li><li><a href="/agencia-tiktok-reels-vitoria/">TikTok y reels</a></li><li><a href="/contenido-para-empresas/">Contenido para empresas y marcas</a></li><li><a href="/agencia-marketing-digital-vitoria/">Marketing digital en Vitoria</a></li></ul></li><li><a href="/contenido-para-empresas/">Empresas</a></li><li><a href="/casos/" aria-current="page">Casos</a></li><li><a href="/blog/">Blog</a></li><li><a href="/quienes-somos/">Quiénes somos</a></li></ul></nav>
+    <a class="btn btn-sm top-cta" href="/#contacto">Hablemos</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><i></i>Menú</button>
   </div>
 </header>
-<nav class="site-nav" aria-label="Principal">
-  <ul>
-    <li><a href="/">Inicio</a></li>
-    <li><a href="/agencia-redes-sociales-vitoria/">Redes sociales</a></li>
-    <li><a href="/grabacion-videos-empresas-vitoria/">Vídeo</a></li>
-    <li><a href="/agencia-publicidad-vitoria/">Publicidad</a></li>
-    <li><a href="/agencia-tiktok-reels-vitoria/">TikTok y reels</a></li>
-    <li><a href="/contenido-para-empresas/">Empresas</a></li>
-    <li><a href="/casos/" aria-current="page">Casos</a></li>
-    <li><a href="/blog/">Blog</a></li>
-    <li><a href="/quienes-somos/">Quiénes somos</a></li>
-  </ul>
-</nav>
-<main id="main" class="wrap">
+<div class="hud" aria-hidden="true"><b>REC</b><span data-tc>00:00:00:00</span></div>
+<main id="main" class="inner">
 <nav class="crumbs" aria-label="Migas de pan"><a href="/">Inicio</a> / Casos de clientes</nav>
-<section class="hero" style="border-top:none; padding-top:28px;">
+<section class="hero">
   <span class="eyebrow">Casos de clientes</span>
-  <h1 style="font-size:clamp(30px,8vw,50px);">Resultados reales, con <em>nombre</em></h1>
+  <h1>Resultados reales, con <em>nombre</em></h1>
   <p class="sub">Más de 400 millones de visualizaciones en más de 12 sectores. Estos son algunos de los clientes, de dónde partían y qué consiguieron.</p>
 </section>
 
@@ -242,18 +234,18 @@
   <div class="cta-block">
     <h2>¿Quieres ser el siguiente caso?</h2>
     <p>Cuéntanos de dónde parte tu negocio y qué quieres conseguir.</p>
-    <div class="cta-row"><a class="cta" href="/cuentanos-tu-proyecto">Cuéntanos tu proyecto →</a></div>
+    <div class="cta-row"><a class="cta" href="/cuentanos-tu-proyecto">Cuéntanos tu proyecto</a></div>
   </div>
 </section>
 </main>
-<footer class="site-foot">
-  <div class="wrap">
+<footer class="foot">
+  <div class="wrap foot-grid">
     <div>
-      <h2>UpKontent</h2>
+      <a class="brand" href="/"><img src="/assets/logo-64.png" alt="" width="30" height="30">UpKontent</a>
       <p>Agencia de contenido y redes sociales en Vitoria-Gasteiz (Álava). Reels, TikToks, vídeo para empresas y publicidad en Meta Ads.</p>
-      <p><a href="tel:+34635201501">635 20 15 01</a> · <a href="mailto:hola@upkontent.com">hola@upkontent.com</a></p>
+      <p><a href="tel:+34635201501">635 20 15 01</a><br><a href="mailto:hola@upkontent.com">hola@upkontent.com</a></p>
       <p>Trabajamos con negocios de Vitoria, Álava y el País Vasco, y con empresas de toda España.</p>
-      <p><a href="https://www.google.com/maps/place/?q=place_id:ChIJo2DH9qlsSooR0aBtyEVMZBg" rel="noopener" target="_blank">Ver UpKontent en Google Maps y sus reseñas</a></p>
+      <p><a href="https://www.google.com/maps/place/?q=place_id:ChIJo2DH9qlsSooR0aBtyEVMZBg" rel="noopener" target="_blank">UpKontent en Google Maps y sus reseñas</a></p>
     </div>
     <div>
       <h2>Servicios</h2>
@@ -263,7 +255,7 @@
       <h2>Síguenos</h2>
       <ul><li><a href="https://www.instagram.com/marketingconlauraa/" rel="noopener" target="_blank">Instagram @marketingconlauraa</a></li><li><a href="https://www.tiktok.com/@mikelgol10" rel="noopener" target="_blank">TikTok @mikelgol10</a></li><li><a href="https://www.instagram.com/mikelgol10/" rel="noopener" target="_blank">Instagram @mikelgol10</a></li><li><a href="https://www.youtube.com/@mikelserranoagencia" rel="noopener" target="_blank">YouTube</a></li><li><a href="https://www.linkedin.com/company/upkontent-agencia-de-contenido-viral" rel="noopener" target="_blank">LinkedIn</a></li></ul>
     </div>
-    <p class="legal">© 2026 UPKONTENT, S.L.U. · <a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/quienes-somos/">Quiénes somos</a></p>
+    <p class="legal"><span>© 2026 UPKONTENT, S.L.U.</span><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad</a><a href="/quienes-somos/">Quiénes somos</a></p>
   </div>
 </footer>
 </body>
