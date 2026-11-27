@@ -120,13 +120,22 @@
   }), { threshold: .25 });
   if (!quieto && !ahorro) d.querySelectorAll('video[data-loop]').forEach(v => bucles.observe(v));
 
-  // Testimonios en vídeo: se reproducen al pulsar, con sonido
+  // Testimonios en vídeo: al pulsar se abren en grande, centrados y con sonido; Esc, la X o fuera del vídeo cierran
+  const caja = d.createElement('dialog'); caja.className = 'visor';
+  caja.innerHTML = '<button class="visor-x" type="button" aria-label="Cerrar el vídeo">&times;</button><video controls playsinline></video>';
+  const pantalla = caja.querySelector('video');
+  const cerrar = () => { pantalla.pause(); pantalla.removeAttribute('src'); pantalla.load(); caja.close(); };
+  caja.querySelector('.visor-x').addEventListener('click', cerrar);
+  caja.addEventListener('click', e => { if (e.target === caja) cerrar(); });
+  caja.addEventListener('cancel', e => { e.preventDefault(); cerrar(); });
+  d.body.appendChild(caja);
   d.querySelectorAll('.vid').forEach(box => {
     const v = box.querySelector('video'), b = box.querySelector('.play');
     if (!v || !b) return;
     b.addEventListener('click', () => {
-      d.querySelectorAll('.vid video').forEach(o => { if (o !== v) o.pause(); });
-      v.controls = true; v.muted = false; v.play(); box.classList.add('playing');
+      const src = v.querySelector('source')?.src || v.src;
+      pantalla.src = src; pantalla.poster = v.poster || '';
+      caja.showModal(); pantalla.muted = false; pantalla.play().catch(() => {});
     });
   });
 
