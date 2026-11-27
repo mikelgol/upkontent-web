@@ -150,4 +150,26 @@
       a.addEventListener('pointermove', ev => { x = ev.clientX; y = ev.clientY; });
     });
   }
+  // Reseñas de Google: flechas del carrusel y "Leer más" solo donde el texto no cabe
+  d.querySelectorAll('.reviews').forEach(sec => {
+    const track = sec.querySelector('.rev-track'), prev = sec.querySelector('.prev'), next = sec.querySelector('.next');
+    if (!track) return;
+    const paso = () => (track.querySelector('.rev')?.getBoundingClientRect().width || 320) + 16;
+    const estado = () => {
+      if (prev) prev.disabled = track.scrollLeft < 8;
+      if (next) next.disabled = track.scrollLeft + track.clientWidth > track.scrollWidth - 8;
+    };
+    prev && prev.addEventListener('click', () => track.scrollBy({ left: -paso(), behavior: quieto ? 'auto' : 'smooth' }));
+    next && next.addEventListener('click', () => track.scrollBy({ left: paso(), behavior: quieto ? 'auto' : 'smooth' }));
+    track.addEventListener('scroll', estado, { passive: true });
+    addEventListener('resize', estado);
+    estado();
+    sec.querySelectorAll('.rev').forEach(rev => {
+      const q = rev.querySelector('blockquote'), b = rev.querySelector('.more');
+      if (q && b && q.scrollHeight > q.clientHeight + 2) {
+        b.hidden = false;
+        b.addEventListener('click', () => { const abierta = rev.classList.toggle('open'); b.textContent = abierta ? 'Leer menos' : 'Leer más'; });
+      }
+    });
+  });
 })();
